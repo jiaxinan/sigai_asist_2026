@@ -109,18 +109,17 @@
   .label { font-weight: 700; font-style: normal; }
 
   /* Panelists */
-  /* Row 1: three people (span 4 of 12); row 2: four people (span 3 of 12) */
+  /* Two rows of three (each card spans 4 of 12 columns) */
   .people {
     display: grid; grid-template-columns: repeat(12, minmax(0, 1fr));
     gap: 32px 20px; margin-top: 8px; align-items: start;
   }
-  .person { text-align: center; grid-column: span 3; }
-  .person:nth-child(-n+3) { grid-column: span 4; }
+  .person { text-align: center; grid-column: span 4; }
   @media (max-width: 560px) {
-    .person, .person:nth-child(-n+3) { grid-column: span 6; }
+    .person { grid-column: span 6; }
   }
   @media (max-width: 420px) {
-    .person, .person:nth-child(-n+3) { grid-column: span 12; }
+    .person { grid-column: span 12; }
   }
   .person img {
     width: 150px; max-width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 50%; object-fit: cover;
@@ -146,6 +145,11 @@
   .person summary::after { content: " ▾"; }
   .person details[open] summary::after { content: " ▴"; }
 
+  .btn-reg {
+    display: inline-block; margin-top: 4px; padding: 10px 20px; border-radius: 4px;
+    background: var(--orange); color: #fff; text-decoration: none; font-weight: 700;
+  }
+  .btn-reg:hover { background: var(--blue); color: #fff; }
   .refs p { padding-left: 2em; text-indent: -2em; font-size: .93rem; margin: 0 0 10px; overflow-wrap: anywhere; }
   .note { font-size: .93rem; color: var(--muted); }
 
@@ -170,6 +174,7 @@
     <li><a href="#introduction">Introduction</a></li>
     <li><a href="#program">Program</a></li>
     <li><a href="#panelists">Panelists</a></li>
+    <li><a href="#registration">Registration</a></li>
     <li><a href="#references">References</a></li>
   </ul>
 </nav>
@@ -177,7 +182,7 @@
 <header class="hero">
   <img src="images/asist_2026_Bangkok.png" alt="ASIS&amp;T 2026 Annual Meeting, Bangkok, November 6–10; Virtual Meeting December 2–4">
   <h1>From Promise to Practice: Rethinking GenAI in LIS Through Global Perspectives</h1>
-  <p class="sub">A panel at <a href="https://www.conftool.org/asist2026/index.php?page=browseSessions&amp;form_date=2026-12-04&amp;form_session=963&amp;mode=table&amp;presentations=show">ASIS&amp;T 2026</a> &middot; Virtual Meeting (SCOOCS Platform)<br><strong>Friday, December 4, 2026 &middot; 4:30–6:00 pm Bangkok time (UTC+7)</strong></p>
+  <p class="sub">A panel at <a href="https://www.conftool.org/asist2026/index.php?page=browseSessions&amp;form_date=2026-12-04&amp;form_session=963&amp;mode=table&amp;presentations=show">ASIS&amp;T 2026</a> &middot; Virtual Meeting (SCOOCS Platform)<br><strong>Date: December 4, 2026 (Friday)<br>Time: 4:30 pm – 6:00 pm ET</strong></p>
   <a class="btn" href="https://www.conftool.org/asist2026/index.php?page=browseSessions&amp;form_date=2026-12-04&amp;form_session=963&amp;mode=table&amp;presentations=show">View session in the conference program</a>
 </header>
 
@@ -205,7 +210,7 @@
 
   <p>This 90-minute session is organized as a moderated comparative conversation. After brief introductions, the moderators will guide three thematic discussion segments (60 minutes in total), each followed by a 10-minute audience exchange and live poll (30 minutes in total). The session closes with open discussion and synthesis. The format is designed to encourage comparison, crosstalk, and audience participation rather than a sequence of stand-alone statements.</p>
 
-  <p class="program-date">Friday, December 4, 2026 &middot; All times in Bangkok time (UTC+7) &middot; ASIS&amp;T 2026 Virtual Meeting</p>
+  <p class="program-date">December 4, 2026 (Friday) &middot; All times in ET &middot; ASIS&amp;T 2026 Virtual Meeting</p>
   <table class="program">
     <tbody>
       <tr>
@@ -315,16 +320,6 @@
     </div>
 
     <div class="person">
-      <div class="photo"><img src="images/maayan-zhitomirsky-geffet.jpg" alt="Maayan Zhitomirsky-Geffet"><div class="role">Panelist</div></div>
-      <div class="name">Maayan Zhitomirsky-Geffet</div>
-      <div class="aff">Bar-Ilan University, Israel</div>
-      <details>
-        <summary>Bio</summary>
-        <p>Dr. Maayan Zhitomirsky-Geffet is a Full Professor in the Department of Information Science and Applied Artificial Intelligence at Bar-Ilan University. Her research develops multi-viewpoint knowledge organization models and data-driven methodologies to analyze bias, plurality, and representation in large-scale textual and cultural datasets across languages and domains. She focuses on identifying cultural, political, and linguistic biases in AI and information systems, including digital heritage collections and social media, and on designing frameworks that move beyond English-centric and single-perspective models toward more inclusive, context-aware AI. In this panel, she will contribute perspectives on multilingual representation, bias, and plurality, especially where GenAI systems flatten cultural and political differences.</p>
-      </details>
-    </div>
-
-    <div class="person">
       <div class="photo"><img src="images/jia-tina-du.jpg" alt="Jia Tina Du"><div class="role">Panelist</div></div>
       <div class="name">Jia Tina Du</div>
       <div class="aff">Charles Sturt University, Australia</div>
@@ -338,6 +333,16 @@
 </section>
 
 <!-- ============ REFERENCES ============ -->
+<!-- ============ REGISTRATION ============ -->
+<section id="registration">
+  <h2>Registration</h2>
+  <p>This panel is part of the ASIS&amp;T 2026 Virtual Meeting. Register under <strong>"REGISTER NOW – Virtual Only"</strong> on the <a href="https://www.asist.org/am2026/am26-reg-rates-and-policies/">AM26 Registration Rates &amp; Policies page</a>.</p>
+  <ul>
+    <li><strong>Already registered for the in-person meeting?</strong> Virtual access is included, so you don't need to register again.</li>
+    <li><strong>Attending virtually only?</strong> Choose the Virtual Only registration. The member student rate is the lowest.</li>  </ul>
+  <a class="btn-reg" href="https://www.asist.org/am2026/am26-reg-rates-and-policies/">Registration rates &amp; policies</a>
+</section>
+
 <section id="references" class="refs">
   <h2>References</h2>
   <p>Cao, Y., Zhou, L., Lee, S., Cabello, L., Chen, M., &amp; Hershcovich, D. (2023). Assessing cross-cultural alignment between ChatGPT and human societies: An empirical study. <em>Proceedings of the First Workshop on Cross-Cultural Considerations in NLP (C3NLP)</em> (pp. 53–67). Association for Computational Linguistics. <a href="https://doi.org/10.18653/v1/2023.c3nlp-1.7">https://doi.org/10.18653/v1/2023.c3nlp-1.7</a></p>
